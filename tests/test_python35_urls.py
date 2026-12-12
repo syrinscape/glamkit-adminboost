@@ -2,7 +2,7 @@ from unittest import TestCase
 
 import python35_test_setup
 
-from django.conf.urls import url
+from django.urls import re_path as url
 from django.contrib import admin
 
 from adminboost import raw_id_admin, urls
