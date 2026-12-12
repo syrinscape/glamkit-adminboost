@@ -1,5 +1,5 @@
 import re
-from django.core.urlresolvers import reverse
+from django.urls import reverse
 from django.template import Library, Node, TemplateSyntaxError, loader
 from django.conf import settings
 
